@@ -2,9 +2,12 @@
 
 ## (modern) Desktop
 
+### OS
+
+* XUbuntu 26.04 LTS.
+
 ### Theme
 
-* XUbuntu 26.04 LTS,
 * [Redmond97-SE Millenium](https://codeberg.org/Sliver_X/Redmond97-SE) theme with [custom patch](https://github.com/martin-damien/redmond97-se-millenium-gtk2-patch) for GTK2/Lazarus,
 * [Win98SE](https://github.com/nestoris/Win98SE) icons theme.
 
