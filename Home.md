@@ -2,6 +2,8 @@
 
 ## (modern) Desktop
 
+<img width="100%" alt="desktop" src="https://github.com/user-attachments/assets/034dc004-9445-4d62-af4e-c9585627d6aa" />
+
 ### OS
 
 * XUbuntu 26.04 LTS.
