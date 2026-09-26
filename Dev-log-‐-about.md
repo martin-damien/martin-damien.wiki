@@ -1,0 +1,1 @@
+Ce journal ne concerne que mes projets persos.
