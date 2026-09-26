@@ -1,3 +1,7 @@
+# Dev log (french)
+
+Mon [journal de dev est disponible ici](dev-log) (en français uniquement).
+
 # Resources
 
 ## (modern) Desktop
