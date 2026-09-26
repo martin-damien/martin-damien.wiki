@@ -3,4 +3,4 @@ Pour savoir le contexte de ces logs, [cliquez ici](dev-log-about).
 
 # Logs
 
-- [Entrée en matière avec le C64](20260926)
+- [2026-09-26 Entrée en matière avec le C64](20260926)
