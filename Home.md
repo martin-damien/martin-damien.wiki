@@ -21,3 +21,6 @@ Mon [journal de dev est disponible ici](dev-log) (en français uniquement).
 
 * [Lazarus](https://www.lazarus-ide.org/) IDE for Desktop application development,
 * [86Box](https://86box.net/) for Win 3.11/9x running.  
+* [VICE](https://vice-emu.sourceforge.io/) for C64 emulation
+* [Kick Assembler](https://www.theweb.dk/KickAssembler/Main.html#frontpage) for CMOS 6510 assembly programming
+* [IceBroLite](https://github.com/Sakrac/icebrolite) for C64 debugging
