@@ -3,4 +3,4 @@ Pour savoir le contexte de ces logs, [cliquez ici](dev-log-about).
 
 # Logs
 
-TODO
+- [Entrée en matière avec le C64](20260926)
