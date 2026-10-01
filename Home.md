@@ -1,6 +1,6 @@
 # Dev log (french)
 
-Mon [journal de dev est disponible ici](dev-log) (en français uniquement).
+🇫🇷 Mon [journal de dev est disponible ici](dev-log) (en français uniquement / only in french).
 
 # Resources
 
